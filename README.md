@@ -33,7 +33,7 @@ I build and ship native Android apps. Since 2024 I have been working on **Cinera
 | [Note-App](https://github.com/bakhromDeveloper/Note-App) | Offline notes app | Kotlin, Room, Hilt |
 | [Dictionary](https://github.com/bakhromDeveloper/Dictionary) | Offline dictionary with favorites | Kotlin, Room |
 | [Test-master](https://github.com/bakhromDeveloper/Test-master) | English level quiz | Kotlin, MVP |
-| [2048-gita](https://github.com/bakhromDeveloper/2048-gita) | The classic 2048 puzzle | Kotlin |
+| [2048](https://github.com/bakhromDeveloper/2048) | The classic 2048 puzzle | Kotlin |
 | [Puzzle-15](https://github.com/bakhromDeveloper/Puzzle-15) | The 15 puzzle with statistics | Java |
 
 Open to remote freelance and contract work.
