@@ -29,7 +29,6 @@ I build and ship native Android apps. Since 2024 I have been working on **Cinera
 |---|---|---|
 | [TV-Launcher](https://github.com/bakhromDeveloper/TV-Launcher) | Home screen launcher for Android TV | Kotlin, Leanback |
 | [Voice-Recorder](https://github.com/bakhromDeveloper/Voice-Recorder) | Voice recorder with noise suppression and WAV export | Kotlin |
-| [Effective-Mobile-Task](https://github.com/bakhromDeveloper/Effective-Mobile-Task) | Product catalog app (test assignment) | Kotlin, Clean Architecture, MVVM, Hilt, Room, Retrofit |
 | [Note-App](https://github.com/bakhromDeveloper/Note-App) | Offline notes app | Kotlin, Room, Hilt |
 | [Dictionary](https://github.com/bakhromDeveloper/Dictionary) | Offline dictionary with favorites | Kotlin, Room |
 | [Test-master](https://github.com/bakhromDeveloper/Test-master) | English level quiz | Kotlin, MVP |
