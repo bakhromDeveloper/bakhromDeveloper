@@ -32,10 +32,8 @@ I build and ship native Android apps. Since 2024 I have been working on **Cinera
 | [Effective-Mobile-Task](https://github.com/bakhromDeveloper/Effective-Mobile-Task) | Product catalog app (test assignment) | Kotlin, Clean Architecture, MVVM, Hilt, Room, Retrofit |
 | [Note-App](https://github.com/bakhromDeveloper/Note-App) | Offline notes app | Kotlin, Room, Hilt |
 | [Dictionary](https://github.com/bakhromDeveloper/Dictionary) | Offline dictionary with favorites | Kotlin, Room |
-| [OpenStreetMap](https://github.com/bakhromDeveloper/OpenStreetMap) | Map sample built with osmdroid | Kotlin |
 | [Test-master](https://github.com/bakhromDeveloper/Test-master) | English level quiz | Kotlin, MVP |
 | [2048-gita](https://github.com/bakhromDeveloper/2048-gita) | The classic 2048 puzzle | Kotlin |
 | [Puzzle-15](https://github.com/bakhromDeveloper/Puzzle-15) | The 15 puzzle with statistics | Java |
-| [4-Pics-1-Word](https://github.com/bakhromDeveloper/4-Pics-1-Word) | Word guessing game | Java, MVP |
 
 Open to remote freelance and contract work.
